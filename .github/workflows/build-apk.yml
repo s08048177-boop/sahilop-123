@@ -29,7 +29,8 @@ jobs:
 
       - name: Setup Capacitor Android
         run: |
-          npm install @capacitor/core @capacitor/cli @capacitor/android
+          npm install --legacy-peer-deps @capacitor/core @capacitor/cli @capacitor/android
+        
           npx cap init "ZipToAPK" "com.sahilop.ziptopapk" --web-dir=dist
           npx cap add android
           npx cap sync android
