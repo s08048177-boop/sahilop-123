@@ -1,0 +1,6 @@
+{
+  "name": "ZipToAPK",
+  "description": "Convert any code ZIP archive into a ready-to-build Android Gradle project with automated GitHub Actions APK workflow, live phone preview, and resized app icons.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
